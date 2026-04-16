@@ -1,0 +1,11 @@
+export * from "./Auth";
+export * from "./Home/HomePage";
+// export * from "./Home/TestComponantPage";
+export * from "./ProjectsPage";
+export * from "./ProjectDetails";
+export * from "./HowToStartPage";
+export * from "./Students/StudentProfilePage";
+export * from "./Doctors/DoctorProfilepage";
+export * from "./Students/StudantPreviewPage";
+export * from "./Doctors/DoctorPreviewpage";
+export * from "./AdminDashboard/AdminDashboard";

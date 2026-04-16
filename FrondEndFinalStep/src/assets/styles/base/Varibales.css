@@ -1,0 +1,452 @@
+@import "tailwindcss";
+
+:root {
+    /* ========================================= */
+    /* LIGHT THEME                  */
+    /* ========================================= */
+
+    /* Core Colors */
+    --primary-color: #2196F3;
+    --primary-color-hover: #1976D2;
+    --danger-color: #ef4444;
+    --success-color: #10b981;
+    --primary-color--overlay: #2196F32c;
+
+    /* Text and Backgrounds */
+    --text-color: #1f2937;
+    --text-color-secondary: #6b7280;
+    --text-light: #ffffff;
+    --text-dark: #111827;
+
+    --bg-color: #ffffff;
+    --bg-light: #f9fafb;
+    --bg-dark: #c4c7cb;
+    --overlay-color: #ffffff50;
+    --card-bg: #f8fafc;
+    --disabled-bg: #9ca3af;
+
+    /* UI Elements */
+    --border-color: #BBDEFB;
+    /* Light blue instead of gray */
+    --hover-bg: #E3F2FD;
+    --shadow-color: rgba(0, 0, 0, 0.08);
+
+    /* Scrollbar */
+    --scrollbar-thumb: #cbd5e1;
+    --scrollbar-thumb-hover: #94a3b8;
+
+    /* 🔍 NEW: Search Result Specifics (Light) */
+    /* This creates a glass effect for the dropdown */
+    --search-dropdown-bg: rgba(255, 255, 255, 0.95);
+    --search-item-border: #f1f5f9;
+    --search-icon-bg: #E3F2FD;
+    /* Very light blue for icon circles */
+    --search-badge-bg: #f3f4f6;
+    --search-badge-text: #4b5563;
+    --search-badge-border: #e5e7eb;
+    --search-highlight: #2196F3;
+    /* Color for active borders/text */
+
+    /* Status Colors */
+    --status-pending-bg: #fefce8;
+    --status-pending-text: #854d0e;
+    --status-pending-border: #fef08a;
+    --status-pending-bg-hover: #fef9c3;
+
+    --status-accepted-bg: #f0fdf4;
+    --status-accepted-text: #166534;
+    --status-accepted-border: #bbf7d0;
+    --status-accepted-bg-hover: #dcfce7;
+
+    --status-rejected-bg: #fef2f2;
+    --status-rejected-text: #991b1b;
+    --status-rejected-border: #fecaca;
+    --status-rejected-bg-hover: #fecaca;
+
+    /* Button Colors */
+    --btn-success-bg: #10b981;
+    --btn-success-hover: #059669;
+    --btn-success-text: white;
+
+    --btn-danger-bg: #ef4444;
+    --btn-danger-hover: #dc2626;
+    --btn-danger-text: white;
+
+    --btn-primary-bg: #2196F3;
+    --btn-primary-hover: #1976D2;
+    --btn-primary-text: white;
+
+    --btn-secondary-bg: #1565C0;
+    --btn-secondary-hover: #0D47A1;
+    --btn-secondary-text: white;
+
+    --btn-outline-color: #2196F3;
+    --btn-outline-hover-bg: #1976D2;
+    --btn-outline-hover-text: white;
+
+    /* Sizing & Misc */
+    --btn-padding-y: 0.5rem;
+    --btn-padding-x: 1.5rem;
+    --btn-border-radius: 15px;
+    --btn-font-size: 1rem;
+    --modal-bg: #ffffff;
+
+
+    /* Card Specifics */
+    --card-border-color: #42A5F5;
+    --card-teq-color: #42A5F5;
+    --card-btn-color: #1976D2;
+    --card-Rating-color: #ffff;
+    --Footer-background-color: #000000;
+
+    /* Effects */
+    --btn-transition: all 0.3s ease;
+    --btn-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    --btn-shadow-hover: 0 4px 8px rgba(0, 0, 0, 0.25);
+
+    /* Animation Constants */
+    --animation-duration: 0.8s;
+    --animation-delay-300: 0.3s;
+    --animation-delay-600: 0.6s;
+    --animation-delay-900: 0.9s;
+    --animation-easing: ease-out;
+    --animation-distance-y: 30px;
+    --animation-distance-y-sm: 20px;
+    --animation-distance-x: 30px;
+    --animation-scale-start: 0.8;
+    --animation-scale-mid: 1.05;
+    --animation-scale-end: 1;
+
+
+    /* notifications */
+    --notification-team-invitation-bg: #E3F2FD;
+    --notification-team-invitation-text: #1976D2;
+    --notification-team-invitation-border: #1976D2;
+
+    --notification-team-accepted-bg: #E8F5E9;
+    --notification-team-accepted-text: #388E3C;
+    --notification-team-accepted-border: #388E3C;
+
+    --notification-team-rejected-bg: #FFEBEE;
+    --notification-team-rejected-text: #D32F2F;
+    --notification-team-rejected-border: #D32F2F;
+
+    --notification-supervision-request-bg: #FFF3E0;
+    --notification-supervision-request-text: #F57C00;
+    --notification-supervision-request-border: #F57C00;
+
+    --notification-supervision-approved-bg: #E1F5FE;
+    --notification-supervision-approved-text: #01579B;
+    --notification-supervision-approved-border: #0277BD;
+
+    --notification-supervision-rejected-bg: #FCE4EC;
+    --notification-supervision-rejected-text: #C2185B;
+    --notification-supervision-rejected-border: #C2185B;
+
+    --notification-project-update-bg: #E0F2F1;
+    --notification-project-update-text: #00838F;
+    --notification-project-update-border: #0097A7;
+
+    --notification-rating-bg: #E3F2FD;
+    --notification-rating-text: #1565C0;
+    --notification-rating-border: #1976D2;
+
+    --notification-admin-broadcast-bg: #E3F2FD;
+    --notification-admin-broadcast-text: #1565C0;
+    --notification-admin-broadcast-border: #1976D2;
+
+    --notification-system-update-bg: #E3F2FD;
+    --notification-system-update-text: #1565C0;
+    --notification-system-update-border: #1976D2;
+
+    --notification-welcome-bg: #F1F8E9;
+    --notification-welcome-text: #558B2F;
+    --notification-welcome-border: #558B2F;
+}
+
+/* ========================================= */
+/* DARK THEME                   */
+/* ========================================= */
+[data-theme="dark"] {
+    /* Core Colors - Blue Theme (More Saturated for Dark) */
+    --primary-color: #42A5F5;
+    --primary-color-hover: #2196F3;
+    --danger-color: #f87171;
+    --success-color: #34d399;
+    --primary-color--overlay: #42A5F52c;
+
+    /* Text and Backgrounds */
+    --text-color: #f3f4f6;
+    --text-color-secondary: #9ca3af;
+    --text-light: #ffffff;
+    --text-dark: #f9fafb;
+
+    --bg-color: #0f172a;
+    /* Slate 900 */
+    --bg-light: #1e293b;
+    /* Slate 800 */
+    --bg-dark: #020617;
+    --overlay-color: #00000085;
+    --card-bg: #1e293b;
+    --disabled-bg: #475569;
+
+    /* UI Elements */
+    --border-color: #1565C0;
+    /* Cool blue borders */
+    --hover-bg: #1E3A8A;
+    /* Dark blue hover */
+    --shadow-color: rgba(0, 0, 0, 0.5);
+    /* Stronger shadow for dark mode */
+
+    /* Scrollbar */
+    --scrollbar-track: #1e293b;
+    --scrollbar-thumb: #475569;
+    --scrollbar-thumb-hover: #64748b;
+    --modal-bg: #1e293b;
+
+    /* 🔍 NEW: Search Result Specifics (Dark) */
+    /* Dark glass effect */
+    --search-dropdown-bg: #0f172a;
+    --search-item-border: #334155;
+    --search-icon-bg: #1565C0;
+    /* Deep blue for icon circles */
+    --search-badge-bg: #0f172a;
+    /* Dark Slate */
+    --search-badge-text: #9ca3af;
+    --search-badge-border: #334155;
+    --search-highlight: #42A5F5;
+    /* Blue Highlight */
+
+    /* Status Colors */
+    --status-pending-bg: #422006ad;
+    --status-pending-text: #fef08aad;
+    --status-pending-border: #713f12ad;
+    --status-pending-bg-hover: #5a370bad;
+
+    --status-accepted-bg: #052e16ad;
+    --status-accepted-text: #bbf7d0;
+    --status-accepted-border: #14532dad;
+    --status-accepted-bg-hover: #064e3bad;
+
+    --status-rejected-bg: #450a0aad;
+    --status-rejected-text: #fecaca;
+    --status-rejected-border: #7f1d1dad;
+    --status-rejected-bg-hover: #7f1d1dad;
+
+    /* Button Colors */
+    --btn-success-bg: #059669;
+    --btn-success-hover: #047857;
+    --btn-success-text: white;
+
+    --btn-danger-bg: #dc2626;
+    --btn-danger-hover: #b91c1c;
+    --btn-danger-text: white;
+
+    --btn-primary-bg: #42A5F5;
+    --btn-primary-hover: #2196F3;
+    --btn-primary-text: #ecf0f1;
+
+    --btn-secondary-bg: #1565C0;
+    --btn-secondary-hover: #0D47A1;
+    --btn-secondary-text: #ecf0f1;
+
+    --btn-outline-color: #42A5F5;
+    --btn-outline-hover-bg: #2196F3;
+    --btn-outline-hover-text: #ecf0f1;
+
+    /* Card Specifics */
+    --card-border-color: #42A5F5;
+    --card-teq-color: #42A5F5;
+    --card-btn-color: #42A5F5;
+    --card-Rating-color: #0f172a;
+
+    /* Effects */
+    --btn-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+    --btn-shadow-hover: 0 4px 10px rgba(0, 0, 0, 0.7);
+
+
+    /* notifications */
+    --notification-team-invitation-bg: #1a3a52;
+    --notification-team-invitation-text: #42A5F5;
+    --notification-team-invitation-border: #42A5F5;
+
+    --notification-team-accepted-bg: #1b5e20;
+    --notification-team-accepted-text: #81C784;
+    --notification-team-accepted-border: #81C784;
+
+    --notification-team-rejected-bg: #b71c1c;
+    --notification-team-rejected-text: #EF5350;
+    --notification-team-rejected-border: #EF5350;
+
+    --notification-supervision-request-bg: #e65100;
+    --notification-supervision-request-text: #FFB74D;
+    --notification-supervision-request-border: #FFB74D;
+
+    --notification-supervision-approved-bg: #0D3B66;
+    --notification-supervision-approved-text: #64B5F6;
+    --notification-supervision-approved-border: #42A5F5;
+
+    --notification-supervision-rejected-bg: #880e4f;
+    --notification-supervision-rejected-text: #F48FB1;
+    --notification-supervision-rejected-border: #F48FB1;
+
+    --notification-project-update-bg: #004d40;
+    --notification-project-update-text: #4DB6AC;
+    --notification-project-update-border: #4DB6AC;
+
+    --notification-rating-bg: #1a3a52;
+    --notification-rating-text: #42A5F5;
+    --notification-rating-border: #64B5F6;
+
+    --notification-admin-broadcast-bg: #1a3a52;
+    --notification-admin-broadcast-text: #42A5F5;
+    --notification-admin-broadcast-border: #64B5F6;
+
+    --notification-system-update-bg: #1a3a52;
+    --notification-system-update-text: #42A5F5;
+    --notification-system-update-border: #64B5F6;
+
+    --notification-welcome-bg: #33691e;
+    --notification-welcome-text: #AED581;
+    --notification-welcome-border: #AED581;
+}
+
+/* ========================================= */
+/* KEYFRAMES                    */
+/* ========================================= */
+
+/* Find @keyframes fadeInUp and REPLACE it with this: */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(calc(-1 * var(--animation-distance-x)));
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeInRight {
+    from {
+        opacity: 0;
+        transform: translateX(var(--animation-distance-x));
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(calc(-1 * var(--animation-distance-y)));
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(var(--animation-distance-y-sm));
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes bounceIn {
+    0% {
+        opacity: 0;
+        transform: scale(var(--animation-scale-start));
+    }
+
+    50% {
+        transform: scale(var(--animation-scale-mid));
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(var(--animation-scale-end));
+    }
+}
+
+/* Animation classes */
+.animate-fade-in-up {
+    animation: fadeInUp var(--animation-duration) var(--animation-easing) forwards;
+}
+
+.animate-fade-in-left {
+    animation: fadeInLeft var(--animation-duration) var(--animation-easing) forwards;
+}
+
+.animate-fade-in-right {
+    animation: fadeInRight var(--animation-duration) var(--animation-easing) forwards;
+}
+
+/* ========================================= */
+/* UTILITY CLASSES                 */
+/* ========================================= */
+
+.animate-fade-in-up {
+    animation: fadeInUp var(--animation-duration) var(--animation-easing) forwards;
+}
+
+.animate-slide-down {
+    animation: slideDown var(--animation-duration) var(--animation-easing) forwards;
+}
+
+.animate-slide-up {
+    animation: slideUp var(--animation-duration) var(--animation-easing) forwards;
+}
+
+.animate-bounce-in {
+    animation: bounceIn var(--animation-duration) var(--animation-easing) forwards;
+}
+
+.animation-delay-300 {
+    animation-delay: var(--animation-delay-300);
+    opacity: 0;
+}
+
+.animation-delay-600 {
+    animation-delay: var(--animation-delay-600);
+    opacity: 0;
+}
+
+.animation-delay-900 {
+    animation-delay: var(--animation-delay-900);
+    opacity: 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+
+    .animate-fade-in-left,
+    .animate-fade-in-right {
+        animation: fadeInUp var(--animation-duration) var(--animation-easing) forwards;
+    }
+
+
+}
